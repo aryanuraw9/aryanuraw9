@@ -24,7 +24,7 @@ Continuously learn new technologies
 
 📫 Connect With Me
 
-gmail: aryanuraw96@gmail.com
+Gmail: aryanuraw96@gmail.com
 
 Linkedin: https://www.linkedin.com/in/aryan-uraw-07130b373/
 
