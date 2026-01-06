@@ -25,8 +25,11 @@ Continuously learn new technologies
 📫 Connect With Me
 
 gmail: aryanuraw96@gmail.com
+
 Linkedin: https://www.linkedin.com/in/aryan-uraw-07130b373/
+
 Instagram: https://www.instagram.com/aryanuraw_06?igsh=ZWlhanZqdjRjdTN1
+
 Portfolio: https://aryanuraw.netlify.app/
 
 ⭐ Feel free to explore my repositories and give feedback!
